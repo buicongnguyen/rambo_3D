@@ -1,6 +1,6 @@
 """Nightfall disguises: outfits the hero (commando or commandoWoman) wears over the rig.
 
-Run: .tools/blender-4.5.3-windows-x64/blender.exe -b --factory-startup --python-exit-code 1 --python art/build_disguises.py
+Run: C:/tools/blender/blender-5.2.5-windows-x64/blender.exe -b --factory-startup --python-exit-code 1 --python art/build_disguises.py
 
 One file, public/models/disguises.glb. Each outfit is a root `dz_<id>` whose children
 `dz_<id>@<Joint>` sit at the commando's joint, so their meshes are in joint space and

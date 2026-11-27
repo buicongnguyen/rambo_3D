@@ -21,7 +21,7 @@ On nonfinale missions, the original number of response guards now arrives throug
 
 ## Art reproduction
 
-Run `.tools/blender-4.5.3-windows-x64/blender.exe --background --python-exit-code 1 --python art/build_relay_house.py`, or use a compatible installed Blender executable. The generator produces `public/models/relayHouse.glb` and editable `art/relay-house.blend`; it does not regenerate unrelated assets.
+Run `C:/tools/blender/blender-5.2.5-windows-x64/blender.exe --background --python-exit-code 1 --python art/build_relay_house.py`, or use a compatible installed Blender executable. The generator produces `public/models/relayHouse.glb` and editable `art/relay-house.blend`; it does not regenerate unrelated assets.
 
 ## Regression coverage
 

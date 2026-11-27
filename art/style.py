@@ -277,7 +277,11 @@ class Kit:
             mesh = o.data
             if mesh.users > 1:
                 o.data = mesh = mesh.copy()
-            uv = mesh.uv_layers.active or mesh.uv_layers.new(name='UVMap')
+            # Blender 5.x leaves no active UV layer after joining onto a mesh that had none; reuse the
+            # first layer instead of adding a second one (which became TEXCOORD_1 and missed the paint).
+            uv = mesh.uv_layers.active or (mesh.uv_layers[0] if len(mesh.uv_layers) else None) or mesh.uv_layers.new(name='UVMap')
+            mesh.uv_layers.active = uv  # 5.x may leave a new or joined layer inactive: glTF then wrote texCoord -1
+            uv.active_render = True
             mw = o.matrix_world
             for loop in mesh.loops:
                 if flat is not None:

@@ -1,6 +1,6 @@
 """Render the wardrobe cards: each hero body in each look (transparent WebP).
 
-Run: .tools/blender-4.5.3-windows-x64/blender.exe -b --factory-startup --python-exit-code 1 --python art/build_disguise_icons.py
+Run: C:/tools/blender/blender-5.2.5-windows-x64/blender.exe -b --factory-startup --python-exit-code 1 --python art/build_disguise_icons.py
 
 Bodies are dressed by disguise_dress.py, the Blender twin of src/wardrobe.ts, so a card
 shows what the game draws. Output: public/ui/look-<body>-<look>.webp ("none" is the

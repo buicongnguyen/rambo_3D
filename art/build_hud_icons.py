@@ -1,6 +1,6 @@
 """Render the touch-control, settings and menu icons (transparent PNGs).
 
-Run: .tools/blender-4.5.3-windows-x64/blender.exe -b --factory-startup --python-exit-code 1 --python art/build_hud_icons.py
+Run: C:/tools/blender/blender-5.2.5-windows-x64/blender.exe -b --factory-startup --python-exit-code 1 --python art/build_hud_icons.py
 
 Chunky, extruded emblems in the Nightfall kit: vivid warm colours over a dark
 backing silhouette, so each icon still reads at 32 px on a busy battlefield.

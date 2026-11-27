@@ -1,6 +1,6 @@
 """Nightfall main asset library: characters, vehicles, props, weapons and projectiles.
 
-Run: .tools/blender-4.5.3-windows-x64/blender.exe --background --python-exit-code 1 --python art/build_assets.py
+Run: C:/tools/blender/blender-5.2.5-windows-x64/blender.exe --background --python-exit-code 1 --python art/build_assets.py
 
 Art direction: stylized AAA toy-soldier look. Chunky readable silhouettes, soft
 bevels, saturated glossy paint and a shared painted-light ramp (see style.py).

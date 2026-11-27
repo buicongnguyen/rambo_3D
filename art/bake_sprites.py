@@ -1,6 +1,6 @@
 """Bake 2.5D sprite sheets of every actor for the phone renderer.
 
-Run: .tools/blender-4.5.3-windows-x64/blender.exe -b --factory-startup --python-exit-code 1 --python art/bake_sprites.py
+Run: C:/tools/blender/blender-5.2.5-windows-x64/blender.exe -b --factory-startup --python-exit-code 1 --python art/bake_sprites.py
 
 Each actor GLB is rendered with an orthographic camera at the game camera's
 pitch (looking down ~47 degrees from the south) in 8 yaw directions. People get

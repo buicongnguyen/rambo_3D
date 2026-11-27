@@ -5,7 +5,7 @@ ninja infantry and its katana, the ammunition box enemies drop, and two late-sta
 command bosses adapted from Steel Front: the SKY WRAITH attack helicopter and the
 IRON SOVEREIGN six-legged walker.
 
-Run: .tools/blender-4.5.3-windows-x64/blender.exe -b --factory-startup --python-exit-code 1 --python art/build_cast.py
+Run: C:/tools/blender/blender-5.2.5-windows-x64/blender.exe -b --factory-startup --python-exit-code 1 --python art/build_cast.py
 
 Contracts (see tests/assets.test.mjs and src/game.ts):
 - characters keep the commando/rifleman joint hierarchy (Motion, Hips, Spine, Head,

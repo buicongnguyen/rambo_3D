@@ -140,7 +140,7 @@ Production output is `dist`; `npm run preview` serves it. Low graphics limits re
 44 original GLB models and their editable `.blend` sources are committed. Five headless generators share the stylized kit in `art/style.py`: chunky toy-like forms, soft bevels, saturated paint and one tiny painted-light ramp per file. Regenerate with:
 
 ```powershell
-$blender = ".tools/blender-4.5.3-windows-x64/blender.exe"
+$blender = "C:/tools/blender/blender-5.2.5-windows-x64/blender.exe"  # Blender 5.2.5 LTS, shared install
 foreach ($script in "build_assets", "build_relay_house", "build_rescue_kit", "build_ruin_wall", "build_infantry_kit", "build_ui_icons") {
   & $blender --background --factory-startup --python-exit-code 1 --python "art/$script.py"
 }

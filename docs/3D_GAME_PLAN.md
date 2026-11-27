@@ -73,7 +73,7 @@ Asset contract:
 - Build once in Blender background mode; ship GLBs so players and ordinary developers do not need Blender installed.
 - Future pass: armature with idle/run/aim/reload clips, silhouette review at gameplay scale, LODs, instanced vegetation, compressed textures if textured materials are introduced.
 
-Regenerate: `.tools/blender-4.5.3-windows-x64/blender.exe --background --python art/build_assets.py` or use any compatible installed Blender 4.5 executable. Portable runtime/download are gitignored, not part of source history.
+Regenerate: `C:/tools/blender/blender-5.2.5-windows-x64/blender.exe --background --python art/build_assets.py` (Blender 5.2.5 LTS, the machine's shared install; not part of source history).
 
 ## 6. Technical architecture
 
